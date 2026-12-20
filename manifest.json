@@ -1,0 +1,12 @@
+{
+  "display_name": "Mushoku Tensei Tracker",
+  "loading_order": 61,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "orion (made for Mushoku Tensei RPG - Six-Sided World)",
+  "version": "0.4.1",
+  "homePage": "",
+  "auto_update": false
+}
